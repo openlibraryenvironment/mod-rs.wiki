@@ -1,4 +1,4 @@
 Welcome to the mod-rs wiki!
 
 Useful links
-* [Developer Onboarding|dev-onboarding]
+* [[Developer Onboarding|dev-onboarding]]
