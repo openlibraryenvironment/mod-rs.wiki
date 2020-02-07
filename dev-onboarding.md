@@ -63,4 +63,14 @@ mod-rs also needs some additional system level configuration to route requests t
 This script will configure mappings from various test ILL symbols to the tenant and create a test request.
 
 
-    groovysh
+# Frontend
+
+The following command is provided as a helper, YMMV, help and support is available on the reshare-dev channel. Reshare front end devs may not approve of this process ;) it's what lazy backend devs are using to quickly provision a setup:
+
+    curl -s "https://raw.githubusercontent.com/openlibraryenvironment/platform-rs/master/helper_scripts/setup" | bash
+    cd rs_ui/platform_rs
+    yarn install
+    stripes serve ./stripes.config.js --hasAllPerms
+
+
+Once you have done this, you should be able to log on to localhost:3000 using the default diku admin user and password and see the various reshare front end applications in your browser.
